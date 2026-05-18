@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fares | Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <meta http-equiv="refresh" content="100">
+    <style>
+        @font-face { font-family: 'fares'; src: url(Priestacy.otf); }
+        @font-face { font-family: 'ali'; src: url(Comfortaa-VariableFont_wght.ttf); }
+
+        body {
+            margin: 0;
+            font-family: 'ali', sans-serif;
+            background: #220142;
+            color: #eee;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        
+        .fixed-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background: linear-gradient(110deg, rgba(11, 1, 22, 0.945) 30%, rgba(36, 2, 80, 0.2) 100%), url('image.webp');
+            background-size: cover;
+            background-position: right;
+            transform: translateZ(0);
+            backface-visibility: hidden;
+        }
+
+
+        .header-name { padding: 10px; }
+        .header-name h1 {
+            font-size: calc(1.5rem + 3vw);
+            font-family: 'fares';
+            color: #fff;
+            margin: 0;
+           text-shadow:  0 0 20px #e084fa;
+            margin:0 0 0 15px;
+            font-weight: 200;
+            position: fixed;
+            background: linear-gradient(to  bottom , #d43dfa 20%, #fff );
+        -webkit-background-clip:text;
+        -webkit-text-fill-color:transparent;
+        animation: fares 1.5s linear 1s 1 normal both;
+        }
+      @keyframes fares{
+        0%{
+            scale: 0%;
+        }
+        
+        50%{
+            scale: 50%;
+        }
+       
+        100%{
+         scale: 100%;
+         rotate: 360deg;
+        }
+      }
+
+        .box {
+            border: 2px solid rgba(231, 52, 255, 0.966);
+            padding: 5px 15px;
+            max-width: 50%;
+            width: 500px;
+            margin: 70px auto 120px auto;
+            border-radius: 40px;
+           background-image:linear-gradient(to bottom ,rgba(36, 2, 80, 0.726) 40%, rgba(231, 52, 255, 0.336));
+            backdrop-filter: blur(15px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+             transition: transform 0.5s cubic-bezier(0.2, 1, 0.3, 1);
+            will-change: transform;
+            transform: translateZ(0);
+             animation: box 1.5s linear 1s 1 normal both;
+        }
+ @keyframes box{
+        0%{
+            scale: 0%;
+        }
+        
+        50%{
+            scale: 50%;
+        }
+       
+        100%{
+         scale: 100%;
+        }
+      }
+
+        /* Auto-Glow on Scroll/Click */
+        section:target .box {
+            border-color: #d43dfa;
+            box-shadow: 0 0 50px rgba(212, 61, 250, 0.6);
+            transform:scale(1.01);
+        }
+        ul li{
+
+            list-style-type: none;
+        }
+
+        .box h1 span { background: linear-gradient(to bottom , #fff 60%, #d43dfa);
+        -webkit-background-clip:text;
+        -webkit-text-fill-color:transparent;
+            font-size: 2rem; text-shadow: 0 0 30px #d43dfa; }
+        .box h3 {text-shadow:0 0 15px #000000; color: #d22dfc; margin-bottom: 20px; }
+        .box h4 ul li::before { content: "✦ "; color: #d22dfc; text-shadow:0 0 5px #000; }
+        .box h4 ul li{text-shadow: 0 1.5px 2px #000,  0 0 30px #d43dfa; font-weight: 100; font-size: 90%;}
+         .box p{font-size: 90%; text-shadow: 0 2px 2px #000000,  0 0 30px rgba(36, 2, 80, 0.993);}
+        .navbar{
+      
+        position: fixed;
+       bottom: 20px;
+        left: 50%;
+        width: auto;
+        min-width: 150px;
+        max-width: 60px;
+        justify-content: space-around;
+        transform: translateX(-50%) translateZ(0) ;
+        display: flex;
+        align-items: center;
+        gap: 40px;
+        padding: 5px 10px;
+        background-color: rgba(10, 0, 19, 0.986);
+        border-radius: 40px;
+       background-image:linear-gradient(to bottom ,rgba(36, 2, 80, 0.726) 40%, rgba(231, 52, 255, 0.336));
+        box-shadow: 0 0 5px 2px #d43dfa   , 0 0 5px 0.5px #d457f3  , 0 0 20px#e371ff;
+        border: lightgray;       
+         animation: nav 1.5s linear 1s 1 normal both;
+        
+        z-index:9999;
+ }
+  @keyframes nav{
+        0%{
+            scale: 0%;
+        }
+        
+        50%{
+            scale: 50%;
+        }
+       
+        100%{
+         scale: 100%;
+        
+        }
+      }
+
+
+        .nav-link img{
+        width: 25px;
+        height: 26px;
+        transition: 0.3s;
+        filter: brightness(0) invert(1);
+     }
+       .nav-link:hover img{
+
+        transform: translateY(-5px);
+        filter: drop-shadow(0 0 12px rgb(255, 96, 255));
+        
+     }
+        .lang-btn {
+            position: fixed;
+           right: 0px;
+            top: 10px;
+            font-family: 'ali';
+            padding: 6px 18px;
+            font-size: 1rem;
+            color: #fff;
+            text-decoration: none;
+            text-shadow: 0 0 10px #d43dfa, 0 0 20px #c605f7;
+             animation: lang 1.5s linear 1s 1 normal both;}
+              @keyframes lang{
+        0%{
+            scale: 0%;
+        }
+        
+        50%{
+            scale: 50%;
+        }
+       
+        100%{
+         scale: 100%;
+         rotate: 360deg;
+        }
+      }
+
+        section { min-height: 100vh; display: flex; align-items: center; }
+        html { scroll-behavior:smooth; }
+    </style>
+</head>
+<body>
+    <DIV class="fixed-bg"></DIV>
+    <a href="index2.html" class="lang-btn">Ar</a>
+
+    <div class="header-name"><h1>Fares</h1></div>
+
+    <section id="home">
+        <div class="box">
+            <h1><span>Hey, I'm Fares </span>🤗</h1>
+            <h3>UI Designer & Web Developer crafting digital experiences.</h3>
+          <h4>  <ul>
+                <li>UI/UX Design</li>
+                <li>Web Design</li>
+                <li>Video Editing</li>
+            </ul></h4>
+            <p>I build modern, fast, and responsive websites that tell a story.</p>
+        </div>
+    </section>
+
+    <section id="work">
+        <div class="box">
+            <h1><span>My Creative Design !</span>🎨</h1>
+            <p>From visual sophistication to seamless usability, I pay attention to every detail.</p>
+            <p>Let's make something amazing together. 💪🏽</p>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="box">
+            <h1><span>Who is Fares?</span> 💡</h1>
+            <p>I believe design is not just about looks, it's about how it feels.</p>
+        </div>
+    </section>
+
+    <nav class="navbar">
+        <a href="#home" class="nav-link"><img src="home.svg" alt="home"></a>
+        <a href="#work" class="nav-link"><img src="chart-histogram.svg" alt="project"></a>
+        <a href="#about" class="nav-link"><img src="user.svg" alt="Portfolio"></a>
+    </nav>
+
+</body>
+</html>
+
+
